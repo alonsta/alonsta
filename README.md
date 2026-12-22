@@ -1,39 +1,30 @@
-# Hi there, I'm alon(e) ;)
+# Hi there, I'm Alon
 
-Welcome to my super duper unique and interesting GitHub profile!  
-I'm 17yo, a 12th grader. currently trying not to give up /s 
+19 years old, studying at the Technion.
 
-### 💻 About Me
-- **Programming Languages I Know**:  
-  Python, C#, Java, JavaScript, Assembly x86, and some C'ish languages.
-  
-- **What I Work On**:  
-  - random things that catch my eye on the internet.
-  - things my teacher told me to do.
-  - discord bots sometimes.
-  - overcomplicating simple concepts to fill the void.
+### About Me
+- **Languages**: Python, C#, Java, JavaScript, x86 Assembly, and some C-ish languages.
+- **What I work on**:
+  - Random things that catch my eye on the internet.
+  - Rocketry and TVC (thrust vector control) design.
+  - Discord bots, sometimes.
+  - Overcomplicating simple concepts, as a hobby.
 
-### 🌱 Currently Learning
-- Calculus and Algorithms + Data Structures in uni.
-- how to make readable code(i could never).
-- some more things....
+### Currently Learning
+- Whatever the Technion throws at me this semester.
+- How to write readable code (still working on it).
 
-### 📌 Goals
-- have as much fun as possible while contributing to society.
-- get my name on the walls of an elbit office.
-- 2025 is the year i get a gf THATS IT!
+### Goals for 2027
+- Have as much fun as possible while contributing to society.
+- Get my name on the walls of a Rafael office.
+- Build something that actually flies.
 
-### 🚀 Hobbies & Interests
-- reading books :).
-- building my programs 500 times a day.
-- gaming becuase its mandatory.
+### Hobbies & Interests
+- Reading books.
+- Rebuilding my programs 500 times a day.
+- Gaming, because it's mandatory.
+- Spending time with my girlfriend.
+
 ---
 
-Thanks for stopping by for my yapp! Feel free to check out my projects and (not) roast me😊. pretty please.
-
-you can find me at **my room**
-
-<!---
-alonsta/alonsta is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Thanks for stopping by. Feel free to check out my projects (and go easy on the roasting).
